@@ -1,8 +1,4 @@
-# Orari-javor
-Projekt Java per krijimin e nje orari javor personal
-
 # Orari Javor
-
 Ky projekt paraqet nje orar javor te organizuar ne Java.
 
 ## Funksionalitetet
